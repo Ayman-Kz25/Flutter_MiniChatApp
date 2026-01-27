@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:task_01/home.dart';
+import 'package:task_01/main.dart';
 import 'package:task_01/products.dart';
 
 class Cart extends StatelessWidget {
